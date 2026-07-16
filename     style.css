@@ -1,0 +1,155 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+body{
+background:#000;
+font-family:'Poppins',sans-serif;
+color:white;
+overflow-x:hidden;
+text-align:center;
+}
+
+#loading{
+height:100vh;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+background:black;
+color:gold;
+animation:fadeOut 4s forwards;
+animation-delay:2s;
+}
+
+#loading h1{
+font-size:45px;
+font-family:'Cinzel',serif;
+text-shadow:0 0 20px gold;
+}
+
+#loading p{
+margin-top:15px;
+font-size:18px;
+color:white;
+}
+
+@keyframes fadeOut{
+to{
+opacity:0;
+visibility:hidden;
+}
+}
+
+.hero{
+padding:80px 20px;
+background:linear-gradient(180deg,#000,#111);
+}
+
+.hero h1{
+font-size:48px;
+font-family:'Cinzel',serif;
+color:gold;
+text-shadow:0 0 15px gold;
+animation:glow 2s infinite alternate;
+}
+
+.hero p{
+margin-top:20px;
+font-size:20px;
+color:#ddd;
+line-height:35px;
+}
+
+@keyframes glow{
+from{
+text-shadow:0 0 10px gold;
+}
+to{
+text-shadow:0 0 30px gold;
+}
+}
+
+.photo{
+padding:50px 20px;
+}
+
+.photo img{
+width:300px;
+max-width:90%;
+border:5px solid gold;
+border-radius:20px;
+box-shadow:0 0 30px gold;
+transition:.5s;
+}
+
+.photo img:hover{
+transform:scale(1.05);
+}
+
+.message{
+padding:50px 25px;
+max-width:800px;
+margin:auto;
+}
+
+.message h2{
+color:gold;
+font-size:36px;
+margin-bottom:25px;
+font-family:'Cinzel',serif;
+}
+
+.message p{
+font-size:20px;
+line-height:40px;
+color:white;
+}
+
+.last{
+padding:80px 20px;
+}
+
+.last h1{
+font-size:45px;
+color:gold;
+}
+
+.last h2{
+margin-top:15px;
+font-size:30px;
+}
+
+.last p{
+margin-top:20px;
+font-size:20px;
+color:#ddd;
+}
+
+.heart{
+position:fixed;
+bottom:-20px;
+font-size:22px;
+animation:float 6s linear infinite;
+pointer-events:none;
+}
+
+@keyframes float{
+
+0%{
+transform:translateY(0);
+opacity:1;
+}
+
+100%{
+transform:translateY(-110vh);
+opacity:0;
+}
+
+}
+
+audio{
+display:none;
+}
